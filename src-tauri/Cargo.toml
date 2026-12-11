@@ -1,0 +1,31 @@
+[package]
+name = "desktop-toolbox"
+version = "1.0.0"
+description = "桌面工具箱 v1：离线文档与图片处理"
+authors = ["Desktop Toolbox"]
+edition = "2021"
+rust-version = "1.77"
+
+[lib]
+name = "desktop_toolbox_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["protocol-asset"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+lopdf = "0.48"
+base64 = "0.22"
+pdf-extract = "0.12.1"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true

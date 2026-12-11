@@ -1,0 +1,40 @@
+{
+  "name": "tauri-desktop-toolbox",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Tauri 桌面工具箱 v1 — 离线可用的文档与图片处理工具",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit -p tsconfig.json && vite build",
+    "build:web": "vite build",
+    "preview": "vite preview --port 1420",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.json",
+    "tauri": "tauri",
+    "app:dev": "tauri dev",
+    "build:portable": "tauri build --no-bundle",
+    "build:installer": "node scripts/build-installer.mjs",
+    "build:win": "tauri build --bundles nsis",
+    "build:win:msi": "tauri build --bundles msi",
+    "test:rust": "cargo test --manifest-path src-tauri/Cargo.toml",
+    "test:e2e": "node scripts/e2e-demo.mjs"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "2.13.0",
+    "@tauri-apps/plugin-dialog": "2.9.0",
+    "@tauri-apps/plugin-opener": "2.7.3",
+    "docx-preview": "0.4.1",
+    "html2canvas": "1.4.1",
+    "jspdf": "4.2.1",
+    "vue": "3.5.47"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.13.0",
+    "@vitejs/plugin-vue": "5.2.4",
+    "playwright": "^1.66.0",
+    "typescript": "5.9.3",
+    "vite": "6.4.6",
+    "vue-tsc": "2.2.12",
+    "ws": "^8.23.2"
+  }
+}

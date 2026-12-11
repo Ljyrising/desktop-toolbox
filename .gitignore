@@ -1,0 +1,24 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+dist-installer/
+src-tauri/target/
+installer/target/
+
+# 测试输出（素材本身保留，产物不入库）
+testdata/output/
+testdata/desktop-out/
+
+# 编辑器与系统
+.vscode/
+.idea/
+*.log
+Thumbs.db
+.DS_Store
+
+# 本地环境
+.env
+.env.local
+*.local
