@@ -22,3 +22,6 @@ Thumbs.db
 .env
 .env.local
 *.local
+
+# 本地助手工作数据（不纳入交付）
+.workbuddy/
