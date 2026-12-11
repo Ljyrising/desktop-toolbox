@@ -154,7 +154,7 @@ export async function readBinaryBase64(path: string): Promise<string> {
 
 /** 应用数据目录（存放 settings/history/gradients JSON） */
 export async function storeLocation(): Promise<string> {
-  if (isDemoMode) return "C:\\Users\\LEGION\\AppData\\Roaming\\com.desktoptoolbox.app\\store";
+  if (isDemoMode) return "C:\\Users\\demo\\AppData\\Roaming\\com.desktoptoolbox.app\\store";
   return invoke<string>("store_dir_path");
 }
 
@@ -195,7 +195,7 @@ export async function pathExists(path: string): Promise<boolean> {
 }
 
 export async function defaultOutputDir(): Promise<string> {
-  if (isDemoMode) return "C:\\Users\\LEGION\\Downloads";
+  if (isDemoMode) return "C:\\Users\\demo\\Downloads";
   return invoke<string>("default_output_dir");
 }
 
@@ -242,9 +242,9 @@ export function stripExt(path: string): string {
 /* ------------------------------------------------------------------ */
 
 const DEMO_PDF_FILES = [
-  "C:\\Users\\LEGION\\Documents\\产品需求文档_v3.pdf",
-  "C:\\Users\\LEGION\\Documents\\季度财务摘要.pdf",
-  "C:\\Users\\LEGION\\Downloads\\合同附件 A.pdf",
+  "C:\\Users\\demo\\Documents\\产品需求文档_v3.pdf",
+  "C:\\Users\\demo\\Documents\\季度财务摘要.pdf",
+  "C:\\Users\\demo\\Downloads\\合同附件 A.pdf",
 ];
 
 interface DemoMeta {
@@ -281,7 +281,7 @@ function demoInspect(path: string): PdfInfo {
 
 function demoStore(fileName: string): string {
   if (fileName === "settings.json") {
-    return JSON.stringify({ outputDir: "C:\\Users\\LEGION\\Documents\\工具箱输出" });
+    return JSON.stringify({ outputDir: "C:\\Users\\demo\\Documents\\工具箱输出" });
   }
   if (fileName === "history.json") {
     return JSON.stringify([
@@ -289,7 +289,7 @@ function demoStore(fileName: string): string {
         id: "demo-1",
         type: "PDF 合并",
         source: "产品需求文档_v3.pdf 等 3 个文件",
-        output: "C:\\Users\\LEGION\\Documents\\工具箱输出\\合并结果.pdf",
+        output: "C:\\Users\\demo\\Documents\\工具箱输出\\合并结果.pdf",
         timestamp: "2026-12-11T14:32:10+08:00",
         status: "success",
         message: "共 27 页",
@@ -298,7 +298,7 @@ function demoStore(fileName: string): string {
         id: "demo-2",
         type: "图片压缩",
         source: "封面banner.png",
-        output: "C:\\Users\\LEGION\\Documents\\工具箱输出\\封面banner_compressed.jpg",
+        output: "C:\\Users\\demo\\Documents\\工具箱输出\\封面banner_compressed.jpg",
         timestamp: "2026-12-11T14:05:47+08:00",
         status: "success",
         message: "1.84 MB → 412 KB",

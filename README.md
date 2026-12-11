@@ -24,13 +24,25 @@
 
 ## 界面预览
 
-| PDF 合并 | 图片取色器 |
+| PDF 合并 | PDF 拆分 |
 | --- | --- |
-| ![PDF 合并](screenshots/01-pdf-merge.png) | ![图片取色器](screenshots/03-color-picker.png) |
+| ![PDF 合并](screenshots/01-pdf-merge.png) | ![PDF 拆分](screenshots/02-pdf-split.png) |
 
-| 渐变配色 | 转换记录 |
+| 图片取色器 | 图片压缩 |
 | --- | --- |
-| ![渐变配色](screenshots/06-gradient.png) | ![转换记录](screenshots/08-records.png) |
+| ![图片取色器](screenshots/03-color-picker.png) | ![图片压缩](screenshots/04-image-compress.png) |
+
+| 格式转换 | 渐变配色 |
+| --- | --- |
+| ![格式转换](screenshots/05-image-convert.png) | ![渐变配色](screenshots/06-gradient.png) |
+
+| docx 转 PDF | 转换记录 |
+| --- | --- |
+| ![docx 转 PDF](screenshots/07-docx-to-pdf.png) | ![转换记录](screenshots/08-records.png) |
+
+| 设置 | 长文档分页 |
+| --- | --- |
+| ![设置](screenshots/09-settings.png) | ![长文档分页](screenshots/10-long-docx.png) |
 
 > 截图由 `scripts/e2e-demo.mjs` 在浏览器预览模式（演示数据）下自动生成，界面与桌面端一致。
 
